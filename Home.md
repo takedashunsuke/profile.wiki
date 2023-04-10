@@ -9,3 +9,4 @@ Welcome to the profile wiki!
 
 ### 3. 技術メモ
 * [zennお気に入り](https://zenn.dev/dashboard/library)
+* [qiita](https://qiita.com/T_SHUNSUKE_1014/likes)
