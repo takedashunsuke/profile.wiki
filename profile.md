@@ -26,7 +26,7 @@
 * オークション業務システム / 撮影システム
 * Struts2 * MySQL * AWS
 
-## 修行
+## 再挑戦
 ### 個人開発(2022/2　~　2022/11)
 * exhiwork.com　/ Nuxt.js * Django Rest Framework * ECS on Fargate
 
