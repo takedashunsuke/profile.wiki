@@ -6,7 +6,7 @@
 
 ### 地域おこし協力隊(2014/10~2017/9)
 * 東京国際ギフトショー出展
-* 越境EC、NY NOW視察
+* 越境EC出品、NY NOW視察
 * 総務省地域おこし協力隊ビジネスアワード
 
 ### 株式会社BIEN(2016/2~)
@@ -30,12 +30,13 @@
 * GrowthStage (2023/1 ~ 2023/2)　「オンライン展示販売システム」 (2023/2/27)
 * 東京アートフェアへ行く (2023/3)
 
-### 再始動(2023/7~)
+### 個人開発を再スタート(2023/7~)
 * www.exhiwork.org (2023/7　~　2024/2)/ Cloudflare * Cinny 
   [Slack系 分散SNS「Matrix」を構築する](https://qiita.com/guskma/items/20fa88c25bfdbfc99c2a)
 * AWS６冠
+　[https://www.credly.com/users/shunsuke-takeda.8a180ad1](https://www.credly.com/users/shunsuke-takeda.8a180ad1)
 * www.exhiwork.com (2024/2　~　)/ Django * Render
-
+[アートコレクションサイトのリリース](https://qiita.com/T_SHUNSUKE_1014/items/99f3fb1f583420b5bf6c)
 * SNS機能リリース
 * リポジトリ機能リリース
 * 東京アートフェアへ行く (2024/3)
