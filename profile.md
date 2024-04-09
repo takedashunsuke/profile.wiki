@@ -4,8 +4,6 @@
 ### 株式会社アストジャパン(2011/10~)
 * ラーメン店運営
 
-### 早島いぐさゲストハウス(2014/8)
-
 ### 地域おこし協力隊(2014/10~2017/9)
 * 東京国際ギフトショー出展
 * 越境EC、NY NOW視察
@@ -13,11 +11,11 @@
 
 ### 株式会社BIEN(2016/2~)
 * exhiwork ドメイン・商標取得
-* NEWORK EXPO OKAYAMA
+* NEWORK EXPO OKAYAMA　
 * STARTUP KINGDOM　岡山予選会　「世界とつながるオンラインギャラリー」 (2018/9/22)
 
 ### 株式会社テクノプロ(2018/12)
-* JFEスチール
+* JFEスチール　ミウラ常駐
 * DataRobot
 * Spring / DB2
 
@@ -26,8 +24,14 @@
 * Struts2 * MySQL * AWS
 
 ### ももスタアクセラレータープログラム(2022/7~)
-* exhiwork.com　(2022/2 ~)/ Nuxt.js * Django * ECS on Fargate
+* exhiwork.com　(2022/2　~　2022/11)/ Nuxt.js * Django Rest Framework * ECS on Fargate
 * canvas (2022/8 ~ 2022/9)　「日本を再生するアートSNS」 (2022/9/25)
 * MoAP   (2022/10 ~ 2022/12)　「アート商談プラットフォーム」 (2022/12/4)
-* GrowthStage (2023/1 ~ 2023/2)　「オンライン展示販売システム」 (2022/2/27)
-* 東京アートフェア (2023/3)
+* GrowthStage (2023/1 ~ 2023/2)　「オンライン展示販売システム」 (2023/2/27)
+* 東京アートフェアへ行く (2023/3)
+
+### 再始動(202/7~)
+* www.exhiwork.org(2023/7　~　)/ Cloudflare
+* www.exhiwork.com(2024/2　~　)/ Django * Render
+* 
+* 東京アートフェアへ行く (2024/3)
