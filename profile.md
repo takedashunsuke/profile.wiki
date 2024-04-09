@@ -37,11 +37,13 @@
 * 東京アートフェアへ行く (2023/3)
 
 ### 個人開発を再スタート(2023/7~)
-1. www.exhiwork.org (2023/7　~　2024/2)/ Cloudflare * Cinny [Slack系 分散SNS「Matrix」を構築する](https://qiita.com/guskma/items/20fa88c25bfdbfc99c2a)
-2. AWS６冠　[https://www.credly.com/users/shunsuke-takeda.8a180ad1](https://www.credly.com/users/shunsuke-takeda.8a180ad1)
+* www.exhiwork.org (2023/7　~　2024/2)/ Cloudflare * Cinnyを検証
+* [Slack系 分散SNS「Matrix」を構築する](https://qiita.com/guskma/items/20fa88c25bfdbfc99c2a)
+* [AWS６冠](https://www.credly.com/users/shunsuke-takeda.8a180ad1)
 
 ### 再度Webサービスを開始(2024/2　~　)
- * www.exhiwork.com / Django * Render[アートコレクションサイトのリリース](https://qiita.com/T_SHUNSUKE_1014/items/99f3fb1f583420b5bf6c)
+ * www.exhiwork.com / Django * Render
+ * [アートコレクションサイトのリリース](https://qiita.com/T_SHUNSUKE_1014/items/99f3fb1f583420b5bf6c)
  1. SNS機能リリース
  2. リポジトリ機能リリース
  3. ブログ機能リリース
