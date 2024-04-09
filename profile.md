@@ -30,8 +30,13 @@
 * GrowthStage (2023/1 ~ 2023/2)　「オンライン展示販売システム」 (2023/2/27)
 * 東京アートフェアへ行く (2023/3)
 
-### 再始動(202/7~)
-* www.exhiwork.org(2023/7　~　)/ Cloudflare
-* www.exhiwork.com(2024/2　~　)/ Django * Render
-* 
+### 再始動(2023/7~)
+* www.exhiwork.org (2023/7　~　2024/2)/ Cloudflare * Cinny 
+  [Slack系 分散SNS「Matrix」を構築する](https://qiita.com/guskma/items/20fa88c25bfdbfc99c2a)
+* AWS６冠
+* www.exhiwork.com (2024/2　~　)/ Django * Render
+
+* SNS機能リリース
+* リポジトリ機能リリース
 * 東京アートフェアへ行く (2024/3)
+* ブログ機能リリース
